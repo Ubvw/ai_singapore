@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
+
+# Pre-built DB artifacts (generate with scripts/build_db.py)
+backend/db/pathology_db.faiss
+backend/db/metadata.json
+backend/db/patches/
+
+demo_cache/
